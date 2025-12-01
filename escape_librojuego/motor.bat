@@ -2,7 +2,7 @@
 REM ============================================================================
 REM Script: motor.bat
 REM Fecha: 15/11/2025
-REM Autor: Jeet Warde, Laura Bescós y Paula Lamelas
+REM Autor: LAGAR
 REM ============================================================================
 
 REM chcp: Cambia la página de códigos activa de la consola
@@ -268,3 +268,4 @@ REM color 75: Fondo marrón/amarillo oscuro (6) + texto negro (0)
 
 REM exit /b: Sale de la subrutina y vuelve al punto de llamada
 exit /b
+
