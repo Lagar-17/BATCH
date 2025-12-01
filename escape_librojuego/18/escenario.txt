@@ -1,0 +1,6 @@
+Empujas el armario con todas tus fuerzas. Este cae hacia adelante pero
+el asesino lo esquiva fácilmente. El armario se estrella contra el suelo.
+Te quedas expuesto y sin plan. El asesino se acerca sin prisa.
+"Buen intento", dice burlonamente.
+
+GAME OVER. El plan no funciono.

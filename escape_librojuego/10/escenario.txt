@@ -1,0 +1,6 @@
+Te quedas inmóvil en el suelo esperando que crea que estás herido.
+El asesino se acerca lentamente y se agacha junto a ti. Sientes
+su respiración en tu cuello. "No soy estúpido", susurra antes
+de que todo se vuelva oscuro.
+
+GAME OVER. El asesino no cayo en tu trampa.

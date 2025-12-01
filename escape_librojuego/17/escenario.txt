@@ -1,0 +1,6 @@
+Contienes la respiración esperando que se vaya. La puerta del armario
+se abre lentamente. El asesino te mira fijamente con una sonrisa.
+"Te encontré", dice con voz helada. Extiende su mano hacia ti.
+Tu escondite fue descubierto.
+
+GAME OVER. Te encontró.

@@ -1,0 +1,6 @@
+Subes las escaleras buscando la salida principal. Llegas a un recibidor
+grande pero todas las puertas y ventanas están tapiadas con tablas.
+Escuchas pasos detrás de ti. Te giras y ves al asesino bloqueando
+las escaleras. No hay salida. Has subido directo a una trampa.
+
+GAME OVER. Elegiste el camino equivocado.
